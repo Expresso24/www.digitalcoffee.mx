@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Coffee</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            coffee: "#003d46",
+            beige: "#ffeac4",
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-coffee text-beige font-sans">
+
+  <!-- NAV -->
+  <header class="sticky top-0 bg-coffee border-b border-beige/20 shadow-md z-50">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+      <div class="flex items-center gap-2 font-bold text-lg">
+        <span class="bg-beige text-coffee px-2 py-1 rounded">☕</span>
+        Digital Coffee
+      </div>
+      <nav class="hidden md:flex gap-6 font-medium">
+        <a href="#home" class="hover:opacity-70">Inicio</a>
+        <a href="#servicios" class="hover:opacity-70">Servicios</a>
+        <a href="#nosotros" class="hover:opacity-70">Nosotros</a>
+        <a href="#contacto" class="hover:opacity-70">Contacto</a>
+      </nav>
+      <a href="https://wa.me/5213312345678?text=Hola%20Digital%20Coffee%20👋%20Me%20interesa%20una%20consulta."
+         target="_blank"
+         class="bg-beige text-coffee font-semibold px-4 py-2 rounded hover:bg-white">
+        Consulta
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="text-center py-20">
+    <img src="logo.png" alt="Logo Digital Coffee" class="mx-auto h-32 mb-6">
+    <h1 class="text-4xl md:text-5xl font-bold max-w-3xl mx-auto">
+      Software a la medida con el sabor de un buen café ☕
+    </h1>
+    <p class="mt-4 max-w-2xl mx-auto text-lg opacity-90">
+      Creamos aplicaciones web y móviles, automatizamos procesos con IA y desplegamos soluciones seguras en la nube.
+    </p>
+    <div class="mt-8 flex justify-center gap-4 flex-wrap">
+      <a href="https://wa.me/5213312345678?text=Hola%20Digital%20Coffee%20👋%20Me%20interesa%20una%20consulta."
+         target="_blank"
+         class="bg-beige text-coffee font-semibold px-6 py-3 rounded-lg hover:bg-white">
+        Agendar por WhatsApp
+      </a>
+      <a href="mailto:digitalcoffee.mx@gmail.com"
+         class="border border-beige px-6 py-3 rounded-lg font-semibold hover:bg-beige hover:text-coffee">
+        Escribir por correo
+      </a>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="bg-beige text-coffee py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">Nuestros Servicios</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl shadow p-6 text-center">
+          <div class="text-4xl mb-3">🤖</div>
+          <h3 class="font-bold text-xl">Automatización & Bots</h3>
+          <p class="mt-2">Chatbots con IA y flujos automáticos para ahorrar tiempo y recursos.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6 text-center">
+          <div class="text-4xl mb-3">🌐</div>
+          <h3 class="font-bold text-xl">Plataformas Web</h3>
+          <p class="mt-2">Aplicaciones web escalables, seguras y listas para crecer.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6 text-center">
+          <div class="text-4xl mb-3">📊</div>
+          <h3 class="font-bold text-xl">Business Intelligence</h3>
+          <p class="mt-2">Paneles de control con KPIs claros y decisiones basadas en datos.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6 text-center">
+          <div class="text-4xl mb-3">📱</div>
+          <h3 class="font-bold text-xl">Apps Móviles</h3>
+          <p class="mt-2">Aplicaciones nativas y multiplataforma en iOS y Android.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6 text-center">
+          <div class="text-4xl mb-3">🖥️</div>
+          <h3 class="font-bold text-xl">Infraestructura & DevOps</h3>
+          <p class="mt-2">Despliegues en servidores Linux, redes seguras y CI/CD con Docker.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6 text-center">
+          <div class="text-4xl mb-3">⚙️</div>
+          <h3 class="font-bold text-xl">Desarrollo a la Medida</h3>
+          <p class="mt-2">Soluciones únicas, integraciones y APIs personalizadas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="bg-white text-coffee py-20">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-8">¿Por qué elegir Digital Coffee?</h2>
+      <p class="max-w-3xl mx-auto mb-12">
+        Somos una startup que combina experiencia técnica con visión de producto. Nuestro enfoque es construir soluciones escalables, seguras y fáciles de usar para empresas modernas.
+      </p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-beige/80 rounded-xl p-6 shadow">
+          <h3 class="font-semibold text-lg">Equipo Ágil</h3>
+          <p class="mt-2 text-sm">Iteraciones rápidas, comunicación clara y entregas constantes.</p>
+        </div>
+        <div class="bg-beige/80 rounded-xl p-6 shadow">
+          <h3 class="font-semibold text-lg">Stack Moderno</h3>
+          <p class="mt-2 text-sm">React, Node, Python, PostgreSQL y despliegues en la nube.</p>
+        </div>
+        <div class="bg-beige/80 rounded-xl p-6 shadow">
+          <h3 class="font-semibold text-lg">Soporte Real</h3>
+          <p class="mt-2 text-sm">Acompañamos a nuestros clientes más allá del lanzamiento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contacto" class="bg-coffee text-beige py-20 text-center">
+    <h2 class="text-3xl font-bold">¿Listo para tu próximo proyecto?</h2>
+    <p class="mt-4">Conversemos tu idea y diseñemos juntos la mejor solución digital.</p>
+    <div class="mt-8 flex justify-center gap-4 flex-wrap">
+      <a href="https://wa.me/5213312345678?text=Hola%20Digital%20Coffee%20👋%20Me%20interesa%20una%20consulta."
+         target="_blank"
+         class="bg-beige text-coffee font-semibold px-6 py-3 rounded-lg hover:bg-white">
+        Agendar por WhatsApp
+      </a>
+      <a href="mailto:digitalcoffee.mx@gmail.com"
+         class="border border-beige px-6 py-3 rounded-lg font-semibold hover:bg-beige hover:text-coffee">
+        Escribir por correo
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-coffee border-t border-beige/20 py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2 font-semibold">
+        <span class="bg-beige text-coffee px-2 py-1 rounded">☕</span>
+        Digital Coffee
+      </div>
+      <p class="text-sm opacity-80">© 2025 Digital Coffee. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
